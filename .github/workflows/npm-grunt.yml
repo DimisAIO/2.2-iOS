@@ -37,7 +37,9 @@ jobs:
         echo "bundle=${{ inputs.bundle }}" >> .env
         echo "url=${{ inputs.url }}" >> .env
         node index.js
-        mv "${{ inputs.name }}.ipa" output.ipa
+        CLEAN_NAME="${{ inputs.name }}"
+        CLEAN_NAME="${CLEAN_NAME// /}"
+        mv "${CLEAN_NAME}.ipa" output.ipa
 
     - name: Upload a Build Artifact
       uses: actions/upload-artifact@v4.3.4
