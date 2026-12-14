@@ -13,7 +13,7 @@ async function main() {
     const BASE_IPA_LINK = ICREATE_MODE
         ? "https://objectstorage.us-phoenix-1.oraclecloud.com/n/axe9yayefpvx/b/iCreateVersions/o/iCreatePro_6.7.1.ipa"
         : "https://github.com/giorgiyay-crypto/2.2-iOS-World/releases/download/ipa/world.ipa";
-    const BASE_BUNDLE_ID = ICREATE_MODE ? "com.camila314.icreate" : "com.robtopx.geometryjump";
+    const BASE_BUNDLE_ID = ICREATE_MODE ? "com.camila314.icreate" : "com.robtop.geometrydashworld";
 
     console.log("2.2 maker for iOS - https://dimisaio.be\n");
     if (ICREATE_MODE) console.log("iCreate Pro mode\n");
@@ -33,10 +33,10 @@ async function main() {
             var bundle = prompt("Bundle id: ");
         }
     } else {
-        var bundle = process.env.bundle ? process.env.bundle : prompt("Enter bundle id (23 chars): ");
+        var bundle = process.env.bundle ? process.env.bundle : prompt("Enter bundle id (28 chars): ");
 
-        while (bundle.length != 23) {
-            console.log("Length isn't 23!!!\n");
+        while (bundle.length != 28) {
+            console.log("Length isn't 28!!!\n");
             var bundle = prompt("Bundle id: ");
         }
     }
