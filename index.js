@@ -10,7 +10,9 @@ async function main() {
     const ICREATE_MODE = process.argv.includes("--icreate");
 
     const BASE_IPA_NAME = ICREATE_MODE ? "icreate.ipa" : "base.ipa";
-    const BASE_IPA_LINK = ICREATE_MODE ? "https://objectstorage.us-phoenix-1.oraclecloud.com/n/axe9yayefpvx/b/iCreateVersions/o/iCreatePro_6.7.1.ipa" : "https://us-east-1.tixte.net/uploads/files.141412.xyz/base.ipa";
+    const BASE_IPA_LINK = ICREATE_MODE
+        ? "https://objectstorage.us-phoenix-1.oraclecloud.com/n/axe9yayefpvx/b/iCreateVersions/o/iCreatePro_6.7.1.ipa"
+        : "https://github.com/giorgiyay-crypto/2.2-iOS-World/releases/download/ipa/world.ipa";
     const BASE_BUNDLE_ID = ICREATE_MODE ? "com.camila314.icreate" : "com.robtopx.geometryjump";
 
     console.log("2.2 maker for iOS - https://dimisaio.be\n");
@@ -83,4 +85,4 @@ async function main() {
     console.log("Done! Project by DimisAIO.be :)");
 }
 
-main(); // ok
+main();
